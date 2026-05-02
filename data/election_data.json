@@ -1,0 +1,204 @@
+{
+  "voter_registration": {
+    "form": "Form 6",
+    "eligibility": {
+      "min_age": 18,
+      "citizenship": "Indian",
+      "residence": "Must be ordinary resident of the constituency"
+    },
+    "documents_required": [
+      "Age proof (Birth Certificate / Passport / Class 10 Certificate)",
+      "Address proof (Aadhaar / Utility Bill / Bank Passbook)",
+      "Recent passport-size photograph",
+      "Aadhaar Card (mandatory for linking)"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "title": "Check Eligibility",
+        "description": "Ensure you are 18+ years old and an Indian citizen",
+        "action": "Verify your date of birth and citizenship status",
+        "source": "https://voters.eci.gov.in"
+      },
+      {
+        "step": 2,
+        "title": "Fill Form 6",
+        "description": "Complete the voter registration form online or offline",
+        "action": "Visit voters.eci.gov.in or nearest ERO office",
+        "source": "https://voters.eci.gov.in/voterregistration"
+      },
+      {
+        "step": 3,
+        "title": "Upload Documents",
+        "description": "Upload age proof, address proof and photograph",
+        "action": "Scan and upload documents in JPG/PDF format",
+        "source": "https://voters.eci.gov.in"
+      },
+      {
+        "step": 4,
+        "title": "BLO Verification",
+        "description": "Booth Level Officer will verify your application",
+        "action": "Wait 30-45 days for verification",
+        "source": "https://eci.gov.in"
+      },
+      {
+        "step": 5,
+        "title": "Get Voter ID EPIC",
+        "description": "Your Elector Photo Identity Card will be issued",
+        "action": "Download e-EPIC from voters.eci.gov.in or collect physical card",
+        "source": "https://voters.eci.gov.in"
+      }
+    ],
+    "official_link": "https://voters.eci.gov.in/voterregistration",
+    "helpline": "1950"
+  },
+  "voting_process": {
+    "steps": [
+      {
+        "step": 1,
+        "title": "Find Your Polling Booth",
+        "description": "Locate your assigned polling station",
+        "action": "Check voters.eci.gov.in or voter slip",
+        "source": "https://voters.eci.gov.in"
+      },
+      {
+        "step": 2,
+        "title": "Carry Valid ID",
+        "description": "Bring Voter ID or any of 12 approved alternative IDs",
+        "action": "Aadhaar, Passport, Driving License, PAN Card, etc.",
+        "source": "https://eci.gov.in"
+      },
+      {
+        "step": 3,
+        "title": "Queue at Polling Station",
+        "description": "Arrive during voting hours 7 AM to 6 PM",
+        "action": "Special lanes for senior citizens and PwD",
+        "source": "https://eci.gov.in"
+      },
+      {
+        "step": 4,
+        "title": "Identity Verification",
+        "description": "Polling officer verifies your identity from electoral roll",
+        "action": "Show your ID, get marked in register",
+        "source": "https://eci.gov.in"
+      },
+      {
+        "step": 5,
+        "title": "Ink Marking",
+        "description": "Indelible ink applied on left index finger",
+        "action": "This prevents double voting",
+        "source": "https://eci.gov.in"
+      },
+      {
+        "step": 6,
+        "title": "Vote on EVM",
+        "description": "Press the button next to your chosen candidate on the EVM",
+        "action": "VVPAT slip appears for 7 seconds for verification",
+        "source": "https://eci.gov.in"
+      }
+    ],
+    "voting_hours": "7:00 AM to 6:00 PM",
+    "alternative_ids": [
+      "Aadhaar Card",
+      "Passport",
+      "Driving License",
+      "PAN Card",
+      "MNREGA Job Card",
+      "Service Identity Card",
+      "Passbook with photo",
+      "Smart Card Labour Ministry",
+      "Pension document with photo",
+      "NPR Smart Card",
+      "Health Insurance Smart Card",
+      "Disability Certificate UDID"
+    ]
+  },
+  "elections": {
+    "lok_sabha": {
+      "name": "Lok Sabha",
+      "frequency": "Every 5 years",
+      "seats": 543,
+      "last_election": "April-June 2024",
+      "next_election": "2029",
+      "description": "Election of MPs to lower house"
+    },
+    "state_assembly": {
+      "name": "State Assembly Vidhan Sabha",
+      "frequency": "Every 5 years per state",
+      "description": "Election of MLAs to state legislatures",
+      "upcoming": [
+        {
+          "state": "Bihar",
+          "expected": "2025"
+        },
+        {
+          "state": "West Bengal",
+          "expected": "2026"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "expected": "2027"
+        },
+        {
+          "state": "Gujarat",
+          "expected": "2027"
+        },
+        {
+          "state": "Rajasthan",
+          "expected": "2028"
+        }
+      ]
+    }
+  },
+  "lost_voter_id": {
+    "immediate_steps": [
+      {
+        "step": 1,
+        "title": "Do Not Panic You Can Still Vote",
+        "description": "You can vote using 12 alternative photo IDs",
+        "alternative_ids": [
+          "Aadhaar",
+          "Passport",
+          "Driving License",
+          "PAN Card"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Download e-EPIC",
+        "description": "Download your digital voter ID instantly if you know your EPIC number",
+        "action": "Visit voters.eci.gov.in and click Download e-EPIC"
+      },
+      {
+        "step": 3,
+        "title": "Apply for Duplicate",
+        "description": "Apply for duplicate voter ID using Form 002",
+        "action": "Visit voters.eci.gov.in and apply for correction or duplicate"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can I vote if I am 17?",
+      "intent": "underage_voting",
+      "answer": "No, you must be 18 years old on the qualifying date January 1st of the year of enrollment to vote in India."
+    },
+    {
+      "question": "How do I check if I am registered?",
+      "intent": "check_registration",
+      "answer": "Visit voters.eci.gov.in and click Search in Electoral Roll to check your name.",
+      "link": "https://voters.eci.gov.in"
+    },
+    {
+      "question": "What if my name is not in the voter list?",
+      "intent": "name_not_found",
+      "answer": "Apply using Form 6 on voters.eci.gov.in. The deadline for registration is usually 30 days before the election.",
+      "link": "https://voters.eci.gov.in/voterregistration"
+    }
+  ],
+  "helplines": {
+    "eci_helpline": "1950",
+    "nvsp": "https://voters.eci.gov.in",
+    "complaint_portal": "https://ecisveep.nic.in"
+  }
+}
